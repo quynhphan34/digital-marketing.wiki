@@ -50,7 +50,7 @@ Internal Link: Internal links to other pages on your site are very useful to vis
 
 **### Stage 3: Off-page SEO - Digital marketing are required**
 
-Off-page SEO is called link building. But we’d like to call it a "more beautiful" name than the website promotion. In addition to the digital marketing strategy that you can make on your website, another method to improve your site's ranking is SEO Off-page. This phase will greatly support the website ranked higher in SERPs.
+Off-page SEO is called link building. But we’d like to call it a "more beautiful" name than the website promotion. In addition to the **digital marketing** strategy that you can make on your website, another method to improve your site's ranking is SEO Off-page. This phase will greatly support the website ranked higher in SERPs.
 
 In Off-page SEO, the two most important factors are the number and quality of backlinks pointing to your website. Here are some suggestions for creating quality backlinks:
 1. Creating compelling and authoritative content to entice people to click on the link.
